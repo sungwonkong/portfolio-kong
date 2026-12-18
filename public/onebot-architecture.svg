@@ -5,9 +5,23 @@
 <text x="450.0" y="74" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">웹 오피스 · CLI · OS 메뉴</text>
 <text x="450.0" y="93" font-size="13" fill="#4B5563" text-anchor="middle">질문과 업무 요청을 받는 곳</text>
 <rect x="150" y="142" width="600" height="84" rx="16" fill="#FFF1E6" stroke="#F97316" stroke-width="2"/>
-<text x="450.0" y="172" font-size="24" text-anchor="middle">🤖</text>
-<text x="450.0" y="196" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">AI 직원</text>
-<text x="450.0" y="215" font-size="13" fill="#4B5563" text-anchor="middle">원봇 · 팀 지식 안내　　또봇 · 코드 리뷰　　큐봇 · QA 등 9명</text>
+<text x="450" y="165" font-size="15" font-weight="700" fill="#92400E" text-anchor="middle">ONEbot · 원봇과 역할별 AI 직원 총 9명</text>
+<g transform="translate(225 0)" text-anchor="middle" fill="#111827">
+<text y="191" font-size="17" font-weight="700">뷰봇</text>
+<text y="213" font-size="15">기획 · 디자인</text>
+</g>
+<g transform="translate(375 0)" text-anchor="middle" fill="#111827">
+<text y="191" font-size="17" font-weight="700">뎁봇</text>
+<text y="213" font-size="15">개발 자동화</text>
+</g>
+<g transform="translate(525 0)" text-anchor="middle" fill="#111827">
+<text y="191" font-size="17" font-weight="700">또봇</text>
+<text y="213" font-size="15">코드 리뷰</text>
+</g>
+<g transform="translate(675 0)" text-anchor="middle" fill="#111827">
+<text y="191" font-size="17" font-weight="700">큐봇</text>
+<text y="213" font-size="15">QA</text>
+</g>
 <rect x="40" y="268" width="250" height="84" rx="16" fill="#E8F1FF" stroke="#3B82F6" stroke-width="2"/>
 <text x="165.0" y="298" font-size="24" text-anchor="middle">📚</text>
 <text x="165.0" y="322" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">공통 지식저장소</text>
