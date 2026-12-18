@@ -46,25 +46,27 @@ export const EXPERIENCES: ExperienceItem[] = [
     company: "CJ OliveNetworks",
     team: "AI Engineering Initiative",
     period: "2026 ~ Present",
-    title: "ONEbot | 코드 리뷰와 QA를 잇는 AI 사무실",
+    title: "ONEbot | 기획부터 QA까지 함께하는 AI 개발팀",
     kind: "architecture",
     techStack: ["GitLab", "Jira", "Confluence", "SQLite", "Claude CLI", "Cursor CLI", "Anthropic API", "OpenAI API", "Microsoft Teams API"],
     summary:
-      "GitLab에 머지 요청(MR)이 올라오면 코드 변경이 요구사항에 맞는지, 어떤 기능을 다시 테스트해야 하는지 함께 확인할 수 있도록 ONEbot을 설계하고 개발했습니다. 로컬 웹 사무실에서 역할별 AI 에이전트 9명의 작업 상태를 확인하고, 담당자의 책상을 선택해 검토 결과에 대해 질문할 수 있습니다.",
+      "기획·디자인부터 개발 자동화, 코드 리뷰, QA까지 한곳에서 진행할 수 있는 멀티 에이전트 플랫폼을 설계하고 개발했습니다. 로컬 웹 사무실에서 AI 직원 9명이 팀의 업무 자료를 공유합니다. 사용자는 각 직원의 책상에서 업무를 요청하고 진행 상황과 결과를 확인합니다.",
     highlights: [
-      "코드 리뷰 담당 또봇이 GitLab의 변경 코드와 Jira·Confluence의 요구사항을 대조합니다.",
-      "QA 연동을 설정한 프로젝트에서는 큐봇이 리뷰 결과를 이어받아 테스트가 빠진 부분과 사람이 확인할 회귀 시나리오를 정리합니다.",
-      "GitLab·Jira·Confluence 자료와 Figma 참조 링크를 SQLite에 저장하고, 자료 간 관계를 기록해 여러 에이전트가 같은 근거를 활용하도록 했습니다.",
-      "모델 호출을 공통 실행 계층으로 분리해 CLI와 API를 바꿔도 팀 지식과 리뷰 이력이 유지되도록 했습니다."
+      "뷰봇은 기획과 디자인을 담당합니다. 만들고 싶은 기능을 뷰봇과 논의하며 화면 구성을 구체화할 수 있습니다.",
+      "뎁봇은 개발 작업을 자동화합니다. 구현할 기능이나 변경 사항을 설명하고 코드 작성을 맡길 수 있습니다.",
+      "또봇은 GitLab 머지 요청(MR)의 변경 코드를 Jira·Confluence에 기록된 요구사항과 대조해 리뷰합니다.",
+      "큐봇은 QA 연동을 설정한 프로젝트에서 또봇의 리뷰를 이어받아 누락된 테스트와 사람이 확인할 회귀 시나리오를 정리합니다."
     ],
     roles: ["Solution Architect", "AI Agent Platform Engineering", "End-to-End Development"],
     responsibilities: [
+      "기획·디자인, 개발 자동화, 코드 리뷰, QA를 담당하는 에이전트의 역할과 공통 실행 구조 설계",
       "웹 사무실의 에이전트별 상태 표시, 대화 화면과 활동 로그 개발",
-      "업무 자료의 시점별 사본과 연결 관계를 관리하는 공통 지식 저장소 설계",
+      "GitLab·Jira·Confluence 자료와 Figma 참조 링크의 연결 관계를 관리하는 SQLite 지식 저장소 구축",
       "GitLab MR 리뷰 결과를 QA 에이전트에 전달하는 처리 흐름 구현",
       "Microsoft Teams에서 받은 업무 요청을 Jira 티켓 처리 및 결과 회신과 연동"
     ],
     achievements: [
+      "원봇이 안내하는 팀 지식과 역할별 업무 도구를 하나의 웹 사무실에 통합해 기획부터 QA까지 같은 자료를 참조할 수 있도록 구현",
       "하나의 MR에서 코드 리뷰와 후속 QA가 어떤 순서로 진행됐는지 활동 로그에서 추적할 수 있도록 구현",
       "작업별 처리 시간과 토큰 사용량을 결과 요약과 함께 표시해 사용량이 큰 작업을 식별할 수 있도록 개선"
     ],
@@ -75,7 +77,7 @@ export const EXPERIENCES: ExperienceItem[] = [
     image: "/onebot-architecture.svg",
     imageWidth: 900,
     imageHeight: 490,
-    imageAlt: "ONEbot 구조도 · 역할별 에이전트가 지식 저장소, 코드 분석 기능, AI 실행 계층을 공유합니다.",
+    imageAlt: "ONEbot 구조도 · 기획·디자인, 개발 자동화, 코드 리뷰, QA 담당 에이전트가 지식 저장소, 코드 분석 기능, AI 실행 계층을 공유합니다.",
     gallery: [{ src: "/ai-office.svg", alt: "ONEbot 웹 사무실 콘셉트 일러스트" }],
     badgeLabel: "Multi-Agent AI",
     isSpotlight: true
