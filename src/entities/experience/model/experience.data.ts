@@ -46,37 +46,38 @@ export const EXPERIENCES: ExperienceItem[] = [
     company: "CJ OliveNetworks",
     team: "AI Engineering Initiative",
     period: "2026 ~ Present",
-    title: "Enterprise AI Employee | 사내 업무 실행형 AI 에이전트 플랫폼",
+    title: "ONEbot | 코드 리뷰와 QA를 잇는 AI 사무실",
     kind: "architecture",
-    techStack: ["Enterprise AI CLI/API", "GitLab", "Confluence", "Jira", "Microsoft Teams API", "Agent Orchestration", "Knowledge Base"],
+    techStack: ["GitLab", "Jira", "Confluence", "SQLite", "Claude CLI", "Cursor CLI", "Anthropic API", "OpenAI API", "Microsoft Teams API"],
     summary:
-      "사내 인증을 거친 로컬 AI CLI/API를 실행 엔진으로 활용하고 GitLab·Confluence·Jira의 분산된 업무 지식을 연결해, Microsoft Teams에서 자연어로 업무를 지시하면 AI 에이전트가 Jira 티켓을 처리하고 실행 결과를 메신저로 보고하는 사내 AI 직원 플랫폼을 설계·구현했습니다. 단순 질의응답을 넘어 기업 내부 지식과 업무 실행 도구를 연결하는 Enterprise Agentic Workflow를 구축한 경험입니다.",
+      "GitLab에 머지 요청(MR)이 올라오면 코드 변경이 요구사항에 맞는지, 어떤 기능을 다시 테스트해야 하는지 함께 확인할 수 있도록 ONEbot을 설계하고 개발했습니다. 로컬 웹 사무실에서 역할별 AI 에이전트 9명의 작업 상태를 확인하고, 담당자의 책상을 선택해 검토 결과에 대해 질문할 수 있습니다.",
     highlights: [
-      "Enterprise AI Integration: 사내 승인된 로컬 AI CLI/API를 기반으로 내부 시스템과 연동되는 AI 실행 구조 설계·구현",
-      "Enterprise Knowledge Layer: GitLab의 코드·개발 이력, Confluence의 문서, Jira의 업무 정보를 연결한 통합 지식 저장소 구축",
-      "Agentic Workflow: Teams 업무 지시 → 관련 사내 지식 조회 → Jira 티켓 처리 → 실행 결과 Teams 회신으로 이어지는 업무 자동화 흐름 구현",
-      "Tool & System Integration: GitLab·Confluence·Jira·Teams API를 연결해 대화 인터페이스와 실제 업무 처리 시스템 간 경계 설계",
-      "Architecture Ownership: 에이전트 실행 흐름, 사내 지식 연계, 업무 자동화 및 결과 피드백까지 엔드투엔드 설계·개발"
+      "코드 리뷰 담당 또봇이 GitLab의 변경 코드와 Jira·Confluence의 요구사항을 대조합니다.",
+      "QA 연동을 설정한 프로젝트에서는 큐봇이 리뷰 결과를 이어받아 테스트가 빠진 부분과 사람이 확인할 회귀 시나리오를 정리합니다.",
+      "GitLab·Jira·Confluence 자료와 Figma 참조 링크를 SQLite에 저장하고, 자료 간 관계를 기록해 여러 에이전트가 같은 근거를 활용하도록 했습니다.",
+      "모델 호출을 공통 실행 계층으로 분리해 CLI와 API를 바꿔도 팀 지식과 리뷰 이력이 유지되도록 했습니다."
     ],
     roles: ["Solution Architect", "AI Agent Platform Engineering", "End-to-End Development"],
     responsibilities: [
-      "사내 AI 실행 환경 및 업무 시스템 연동 아키텍처 설계",
-      "GitLab·Confluence·Jira 기반 지식 저장소 구축",
-      "Teams 기반 자연어 업무 지시 및 결과 회신 프로세스 구현",
-      "Jira 티켓 자동 처리 에이전트 워크플로 개발"
+      "웹 사무실의 에이전트별 상태 표시, 대화 화면과 활동 로그 개발",
+      "업무 자료의 시점별 사본과 연결 관계를 관리하는 공통 지식 저장소 설계",
+      "GitLab MR 리뷰 결과를 QA 에이전트에 전달하는 처리 흐름 구현",
+      "Microsoft Teams에서 받은 업무 요청을 Jira 티켓 처리 및 결과 회신과 연동"
     ],
     achievements: [
-      "사내 업무 지식 검색과 실행 기능을 하나의 AI 에이전트 워크플로로 통합",
-      "메신저에서 업무 지시부터 Jira 처리 결과 확인까지 연결되는 실행형 인터페이스 구현"
+      "하나의 MR에서 코드 리뷰와 후속 QA가 어떤 순서로 진행됐는지 활동 로그에서 추적할 수 있도록 구현",
+      "작업별 처리 시간과 토큰 사용량을 결과 요약과 함께 표시해 사용량이 큰 작업을 식별할 수 있도록 개선"
     ],
     challenges: [
-      "서로 다른 사내 시스템의 지식과 업무 실행 흐름 통합",
-      "AI 응답 생성과 실제 업무 시스템 변경 작업 간 책임 경계 설계",
-      "사내 인증된 AI 실행 환경에서 여러 API를 조합하는 엔드투엔드 오케스트레이션"
+      "여러 저장소에 걸친 변경의 영향을 파악하기 위해 현재 코드와 저장소 간 연동 규약을 함께 분석하도록 설계",
+      "모델별 호출 방식의 차이를 공통 실행 계층에서 처리하고 업무 기록은 별도로 관리"
     ],
-    image: "/ai-office.svg",
-    imageAlt: "AI 직원 메타버스 사무실 콘셉트 일러스트",
-    badgeLabel: "Enterprise Agentic AI",
+    image: "/onebot-architecture.svg",
+    imageWidth: 900,
+    imageHeight: 490,
+    imageAlt: "ONEbot 구조도 · 역할별 에이전트가 지식 저장소, 코드 분석 기능, AI 실행 계층을 공유합니다.",
+    gallery: [{ src: "/ai-office.svg", alt: "ONEbot 웹 사무실 콘셉트 일러스트" }],
+    badgeLabel: "Multi-Agent AI",
     isSpotlight: true
   },
 
